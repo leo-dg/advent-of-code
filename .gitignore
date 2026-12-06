@@ -407,6 +407,7 @@ MigrationBackup/
 FodyWeavers.xsd
 
 # VS Code files for those working on multiple tools
+.vscode/
 .vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
@@ -431,3 +432,6 @@ FodyWeavers.xsd
 inputs/
 2021/go.mod
 input.txt
+notes.md
+input*.txt
+target/

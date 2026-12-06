@@ -1,4 +1,5 @@
-﻿using AdventOfCode2025.Services;
+﻿using AdventOfCode2025.Day5;
+using AdventOfCode2025.Services;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace AdventOfCode2025
@@ -13,6 +14,8 @@ namespace AdventOfCode2025
             services.AddScoped<Day3.Day3>();
             services.AddScoped<Day4.Day4>();
             services.AddScoped<Day5.Day5>();
+            services.AddScoped<Day6.Day6>();
+            services.AddScoped<Day7.Day7>();
 
             return services;
         }
