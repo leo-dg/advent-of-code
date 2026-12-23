@@ -13,7 +13,7 @@ namespace AdventOfCode2026.Solvers
             var currentPosition = 0;
             var totalDistance = 0;
 
-            foreach (var point in input.ToCharArray())
+            foreach (var point in input)
             {
                 var nextPosition = Waypoints.IndexOf(point);
  
